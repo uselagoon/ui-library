@@ -1,3 +1,10 @@
+# Archiving of ui-library
+
+**This repository has been archived and is no longer maintained.**
+
+The ui-library has been merged into [uselagoon/lagoon-beta-ui](https://github.com/uselagoon/lagoon-beta-ui).
+The package now lives under [`src/ui-library`](https://github.com/uselagoon/lagoon-beta-ui/tree/main/src/ui-library).
+
 # @uselagoon/ui-library
 
 A component library based on [Shadcn](https://ui.shadcn.com/) and [Tailwind](https://tailwindcss.com/) for all things Lagoon related.
